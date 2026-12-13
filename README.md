@@ -18,4 +18,6 @@ A one-page promotional site. Files: `index.html` (content), `style.css` (design)
 - **Undo:** open the file's **History** and restore an earlier version.
 - **Custom domain (optional):** Settings > Pages > Custom domain, add the DNS record GitHub shows, then tick Enforce HTTPS.
 
-Keep the site promotional (link buyers to Amazon); GitHub Pages is not meant for running a store.
+- **Companion toolkit link.** The Toolkit section's button points to the Payhip product page, https://payhip.com/b/Si9QN. If the Payhip URL ever changes, search `index.html` for `payhip.com` and replace it.
+
+Keep the site promotional (link buyers to Amazon and Payhip); GitHub Pages is not meant for running a store.
