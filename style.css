@@ -103,7 +103,8 @@ blockquote{margin:0;font-size:var(--text-sm);line-height:1.65;color:var(--ink);b
 .kit .lede{margin-bottom:1.5rem}
 .kit-list{list-style:none;margin:0;padding:0;display:grid;gap:.85rem}
 .kit-list li{background:#fff;border-radius:10px;padding:1.1rem 1.3rem;border-left:4px solid var(--gold)}
-.kit-list strong{display:block;color:var(--navy);margin-bottom:.2rem}
+.kit-list strong{display:block;color:var(--navy);margin-bottom:.7rem;line-height:1.35}
+.kit-list span{display:block}
 .kit-list span{font-size:var(--text-sm);color:var(--muted)}
 .btn-primary[href]:hover{background:#16294a}
 .note a{color:var(--navy)}
