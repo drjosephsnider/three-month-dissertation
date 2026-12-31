@@ -124,10 +124,6 @@ blockquote{margin:0;font-size:var(--text-sm);line-height:1.65;color:var(--ink);b
 .author img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:5px solid var(--navy)}
 .author p{max-width:65ch}
 .contact{font-size:var(--text-sm);color:var(--muted)}
-.ai-note{margin-top:1.75rem;padding-top:1.5rem;border-top:1px solid color-mix(in srgb,var(--navy) 20%,transparent)}
-.ai-note h3{margin:0 0 .5rem;color:var(--navy);font-size:var(--text-lg,1.25rem)}
-.ai-note p{margin-bottom:0}
-.ai-note .note{margin-top:.5rem}
 
 .foot{background:var(--navy-d);color:#c9d1e0;padding:2rem 0;font-size:var(--text-xs)}
 .foot p{margin:.3rem 0}
